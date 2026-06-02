@@ -9,7 +9,7 @@
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=0xSHSH&label=Profile+Views&color=7c3aed&style=flat-square)](https://github.com/0xSHSH)
-[![Twitter](https://img.shields.io/badge/Twitter-@ShnmukhSharma7-7c3aed?style=flat-square&logo=x&logoColor=white)](https://x.com/ShnmukhSharma7)
+[![Twitter](https://img.shields.io/badge/Twitter-@ShanmukhSharma7-7c3aed?style=flat-square&logo=x&logoColor=white)](https://x.com/ShnmukhSharma7)
 [![GitHub](https://img.shields.io/badge/GitHub-0xSHSH-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/0xSHSH)
 
 </div>

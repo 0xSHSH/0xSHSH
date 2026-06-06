@@ -116,9 +116,9 @@ const shanmukh: Developer = {
 
 <div align="center">
 
-[![Twitter](https://img.shields.io/badge/Twitter%20%2F%20X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/ShnmukhSharma7)
+[![Twitter](https://img.shields.io/badge/Twitter%20%2F%20X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/ShanmukhSharma7)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-sharma)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-sharma-8220b0391/)
 &nbsp;
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 &nbsp;

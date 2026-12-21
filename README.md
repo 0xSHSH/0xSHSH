@@ -1,133 +1,43 @@
-<div align="center">
+<img src="./assets/horizon.png" width="100%" alt="Shanmukh Sharma · 0xSHSH · AI, full-stack engineering and Web3">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d0221,60:1a0533,100:2d1b69&height=220&section=header&text=0xSHSH&fontSize=90&fontColor=c084fc&fontAlignY=38&desc=Shanmukh%20Sharma&descSize=24&descAlignY=62&descColor=e2d9f3&animation=fadeIn&stroke=7c3aed&strokeWidth=2" width="100%"/>
+<p align="center">
+  <a href="https://shanmukh-sharma-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shanmukh-sharma-8220b0391/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/ShanmukhSharma7">X</a> &nbsp; · &nbsp;
+  <a href="https://github.com/0xSHSH?tab=repositories">Projects</a>
+</p>
 
-<br/>
+I’m **Shanmukh**, a full-stack developer building AI tools and interactive software. I like making the decisions inside a program visible. What pushed a candidate up a ranking? Why did one sort take more steps than another?
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Full+Stack+Developer+%F0%9F%94%A5;AI+Enthusiast+%F0%9F%A4%96" alt="Typing SVG" />
+## Selected work
 
-<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/0xSHSH/redrob-talentgraph-ai"><img src="./assets/talent.png" width="100%" alt="TalentGraph AI — a highlighted path through a ranking network"></a>
+<h3>TalentGraph AI</h3>
+<p>Rank 100,000 candidate profiles on a CPU. The Python engine gives more weight to what people built than to the skills they list.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>Next.js</code></p>
+<a href="https://redrob-talentgraph-ai.vercel.app/"><strong>Demo</strong></a> · <a href="https://github.com/0xSHSH/redrob-talentgraph-ai">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/0xSHSH/AlgoViz"><img src="./assets/sort.png" width="100%" alt="AlgoViz — two highlighted bars trading places in a sort"></a>
+<h3>AlgoViz</h3>
+<p>Run up to four sorting algorithms on the same input. Step back through a swap and compare how many times each algorithm touches the data.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>React</code></p>
+<a href="https://algoviz777.vercel.app/compare"><strong>Try it</strong></a> · <a href="https://github.com/0xSHSH/AlgoViz">Source</a>
+</td>
+</tr>
+</table>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=0xSHSH&label=Profile+Views&color=7c3aed&style=flat-square)](https://github.com/0xSHSH)
-[![Twitter](https://img.shields.io/badge/Twitter-@ShanmukhSharma7-7c3aed?style=flat-square&logo=x&logoColor=white)](https://x.com/ShnmukhSharma7)
-[![GitHub](https://img.shields.io/badge/GitHub-0xSHSH-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/0xSHSH)
+## More to explore
 
-</div>
+- **[Open Source Programs](https://open-source-programs-iota.vercel.app/)** — Find paid or remote mentorships and check application deadlines on a timeline. [Source](https://github.com/0xSHSH/open-source-programs)
+- **[FinTech Nexus](https://fin-tech-nexus.vercel.app/)** — Try a payment flow across a simulated crypto and fiat wallet with demo funds. [Source](https://github.com/0xSHSH/FinTech-Nexus)
+- **[SnippetLoom](https://github.com/0xSHSH/snippetloom)** — Review Gemini-generated code before it reaches your editor. The desktop app includes an offline example.
 
-<br/>
+## What I’m exploring
 
----
+I’m interested in how much control to give an AI agent, especially when it can act on a user’s behalf. One design choice I keep coming back to is **where to pause for human review**. In SnippetLoom, that pause comes between generation and paste.
 
-## 🧬 Who Am I
-
-```typescript
-const shanmukh: Developer = {
-  alias       : "0xSHSH",
-  name        : "Shanmukh Sharma",
-  location    : "/root 🌍",
-  roles       : ["Full Stack Dev", "Web3 Engineer", "AI Enthusiast"],
-
-  stack: {
-    frontend  : ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend   : ["Node.js", "Express", "Python", "REST APIs"],
-    web3      : ["Solidity", "Ethers.js", "Web3.js", "Hardhat", "DeFi"],
-    ai        : ["LangChain", "OpenAI API", "AI Agents", "LLMs"],
-    languages : ["TypeScript", "JavaScript", "Python", "Solidity", "Java", "C++"],
-    databases : ["PostgreSQL", "MongoDB", "Redis"],
-    tools     : ["Git", "Docker", "Linux", "VS Code"],
-  },
-
-  currentlyBuilding : "On-chain + AI-powered full stack systems 🚀",
-  contact           : "https://x.com/ShnmukhSharma7",
-};
-```
-
----
-
-## ⚡ Tech Arsenal
-
-<div align="center">
-
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🔧 Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🔗 Web3 & Blockchain
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
-![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=for-the-badge&logo=metamask&logoColor=white)
-
-### 🤖 AI & ML
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🏷️ Project | 📝 Description | 🔧 Stack | ⭐ |
-|:----------|:--------------|:--------|:--|
-| [🏦 FinTech-Nexus](https://github.com/0xSHSH/FinTech-Nexus) | Unified crypto-fiat wallet with instant transactions & investment tools | JavaScript | [![Stars](https://img.shields.io/github/stars/0xSHSH/FinTech-Nexus?style=flat-square&color=7c3aed)](https://github.com/0xSHSH/FinTech-Nexus) |
-| [📊 AlgoViz](https://github.com/0xSHSH/AlgoViz) | Visual sorting algorithm comparator — performance, efficiency & stability | JavaScript | [![Stars](https://img.shields.io/github/stars/0xSHSH/AlgoViz?style=flat-square&color=7c3aed)](https://github.com/0xSHSH/AlgoViz) |
-| [🔐 RandomPass](https://github.com/0xSHSH/RandomPass) | Customizable password generator with strength assessment | CSS/JS | [![Stars](https://img.shields.io/github/stars/0xSHSH/RandomPass?style=flat-square&color=7c3aed)](https://github.com/0xSHSH/RandomPass) |
-| [🤖 AI](https://github.com/0xSHSH/AI) | AI learning, agents & experiments | Python | [![Stars](https://img.shields.io/github/stars/0xSHSH/AI?style=flat-square&color=7c3aed)](https://github.com/0xSHSH/AI) |
-| [🐍 PyLibProjects](https://github.com/0xSHSH/PyLibProjects) | Python library explorations & mini-projects | Python | [![Stars](https://img.shields.io/github/stars/0xSHSH/PyLibProjects?style=flat-square&color=7c3aed)](https://github.com/0xSHSH/PyLibProjects) |
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![streak](https://streak-stats.demolab.com?user=0xSHSH&theme=tokyonight&hide_border=true&background=0d0221&stroke=7c3aed&ring=c084fc&fire=f59e0b&currStreakLabel=c084fc&sideLabels=e2d9f3&dates=9ca3af)
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-[![Twitter](https://img.shields.io/badge/Twitter%20%2F%20X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/ShanmukhSharma7)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-sharma-8220b0391/)
-&nbsp;
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xSHSH)
-
-<br/><br/>
-
-*I don't wait for the perfect moment — I ship, learn, and iterate.*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,60:1a0533,100:000000&height=140&section=footer" width="100%"/>
+If you’re working on AI agents, developer tools or on-chain applications, [tell me what you’re building](https://www.linkedin.com/in/shanmukh-sharma-8220b0391/).

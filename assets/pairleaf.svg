@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202">
+<title>Pairleaf • Transfer between Mac and Android</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b182a"/><stop offset="1" stop-color="#144940"/></linearGradient>
+<linearGradient id="ink" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#62efc4"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="#fff" opacity=".17"/></pattern>
+</defs>
+<rect width="600" height="202" rx="20" fill="url(#bg)"/>
+<rect width="600" height="202" rx="20" fill="url(#dots)"/>
+<g fill="none" stroke="#62efc4" stroke-linecap="round" stroke-linejoin="round">
+
+<g opacity=".17"><circle cx="313" cy="101" r="68"/><circle cx="313" cy="101" r="88"/><circle cx="313" cy="101" r="108"/><circle cx="313" cy="101" r="128"/><circle cx="313" cy="101" r="148"/></g>
+<rect x="65" y="37" width="202" height="122" rx="11" fill="#102738" stroke-width="3"/>
+<path d="M49 160H283Q280 170 262 170H70Q52 170 49 160" fill="url(#ink)" stroke="none"/>
+<path d="M80 59H251M122 59V145" opacity=".35" stroke-width="2"/>
+<path d="M82 49h1m9 0h1m9 0h1" stroke-width="5"/>
+<path d="M86 77h21m-21 15h17m-17 15h21" stroke-width="5" opacity=".5"/>
+<path d="M171 121Q148 80 215 78Q219 133 171 121" fill="url(#ink)" stroke="none"/>
+<path d="M163 131L198 96" stroke="#143939" stroke-width="4"/>
+<rect x="431" y="18" width="87" height="166" rx="17" fill="#102738" stroke-width="3"/>
+<path d="M464 29h21m-24 144h27" stroke-width="4"/>
+<rect x="444" y="59" width="47" height="19" rx="8" fill="url(#ink)"/>
+<rect x="456" y="86" width="49" height="19" rx="8" fill="#62efc4" opacity=".48"/>
+<rect x="444" y="113" width="32" height="19" rx="8" fill="url(#ink)"/>
+<path d="M282 83H414M414 117H282" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M401 72l13 11-13 11M295 106l-13 11 13 11" stroke-width="4"/>
+<circle cx="367" cy="83" r="6" fill="#fff"/><circle cx="325" cy="117" r="6" fill="#fff"/>
+</g></svg>

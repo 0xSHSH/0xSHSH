@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202">
+<title>Framebloom • Orbit storyboard and audio timeline</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#111631"/><stop offset="1" stop-color="#492970"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe5a8"/><stop offset="1" stop-color="#ff7297"/></linearGradient>
+<radialGradient id="earth" cx=".3" cy=".18" r=".8"><stop stop-color="#b6faff"/><stop offset=".54" stop-color="#8075ec"/><stop offset="1" stop-color="#302569"/></radialGradient>
+<pattern id="stars" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#dcd6ff" opacity=".25"/></pattern>
+</defs>
+<rect width="600" height="202" rx="20" fill="url(#bg)"/><rect width="600" height="202" rx="20" fill="url(#stars)"/>
+<g fill="#171738" stroke="#9271cf" stroke-width="2">
+<rect x="38" y="37" width="155" height="100" rx="11"/><rect x="204" y="27" width="192" height="120" rx="12" stroke="#ffd49d"/><rect x="407" y="37" width="155" height="100" rx="11"/></g>
+<circle cx="115" cy="87" r="30" fill="url(#sun)"/>
+<path fill="#624eac" d="M45 127l51-40 43 27 24-17 23 30Z"/><path fill="#a58bff" d="M45 127l26-22 30 12 29-22 56 32Z"/>
+<circle cx="300" cy="87" r="44" fill="url(#earth)"/>
+<ellipse cx="300" cy="87" rx="85" ry="21" transform="rotate(-17 300 87)" fill="none" stroke="#f3c8ff" stroke-width="2"/>
+<circle cx="371" cy="55" r="6" fill="#ffddaa"/>
+<circle cx="300" cy="87" r="30" fill="#191533" opacity=".8"/>
+<path d="M292 72l24 15-24 15Z" fill="white"/>
+<circle cx="484" cy="87" r="30" fill="url(#earth)"/><circle cx="497" cy="78" r="29" fill="#171738"/>
+<path d="M516 55l2 8 8 2-8 2-2 8-2-8-8-2 8-2Z" fill="#fff0ce"/>
+<path stroke="#c6adff" stroke-linecap="round" stroke-width="4" d="M41 170v4M48 169v6M55 167v10M62 165v14M69 163v18M76 163v18M83 165v14M90 169v6M97 166v12M104 161v22M111 159v26M118 158v28M125 160v24M132 164v16M139 169v6M146 167v10M153 164v16M160 164v16M167 165v14M174 167v10M181 169v6M188 170v4M195 170v4M202 168v8M209 165v14M216 163v18M223 163v18M230 164v16M237 167v10M244 168v8M251 163v18M258 159v26M265 158v28M272 159v26M279 162v20M286 167v10M293 169v6M300 166v12M307 164v16M314 165v14M321 167v10M328 169v6M335 170v4M342 170v4M349 168v8M356 166v12M363 163v18M370 162v20M377 163v18M384 166v12M391 170v4M398 165v14M405 161v22M412 158v28M419 159v26M426 161v22M433 165v14M440 170v4M447 167v10M454 165v14M461 165v14M468 167v10M475 169v6M482 170v4M489 170v4M496 169v6M503 166v12M510 163v18M517 162v20M524 162v20M531 164v16M538 168v8M545 167v10M552 162v20M559 159v26"/>
+<path stroke="#ffbd95" stroke-width="3" d="M338 154v36"/><path fill="#ffbd95" d="M331 154h14l-7 9Z"/>
+</svg>

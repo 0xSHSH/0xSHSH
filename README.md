@@ -9,18 +9,16 @@
 
 I’m **Shanmukh**, a full-stack developer building AI tools, interactive visualizations and apps that run locally. I like giving people a way to inspect what software does and change the outcome.
 
-**How can a candidate score fewer points and still climb from #48 to #5?** In my [Ranking Lab](https://redrob-talentgraph-ai.vercel.app/lab?remove=both&rank=48), removing two scoring factors costs other candidates more points. You can replay the change and inspect the math.
-
 ## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/0xSHSH/redrob-talentgraph-ai"><img width="100%" src="./assets/talent.png" alt="A highlighted path through a scoring network"></a>
-<h3><a href="https://github.com/0xSHSH/redrob-talentgraph-ai">TalentGraph AI</a></h3>
-<p>Trace one candidate’s score across 100,000 profiles. Switch off two factors and see how the shortlist changes.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>Next.js</code></p>
-<a href="https://redrob-talentgraph-ai.vercel.app/lab?remove=both&amp;rank=48"><strong>Open Ranking Lab ↗</strong></a> · <a href="https://github.com/0xSHSH/redrob-talentgraph-ai">Source</a>
+<a href="https://github.com/0xSHSH/framebloom"><img width="100%" src="./assets/framebloom.svg" alt="Framebloom storyboard with a sunset, an orbit scene and a narration waveform"></a>
+<h3><a href="https://github.com/0xSHSH/framebloom">Framebloom</a></h3>
+<p>Turn a prompt into a narrated video. Inspect the scene plan, choose a renderer and export the finished MP4.</p>
+<p><code>Ollama</code> <code>Celery</code> <code>FFmpeg</code></p>
+<a href="https://github.com/0xSHSH/framebloom#watch-a-sample"><strong>8-second sample ↗</strong></a> · <a href="https://github.com/0xSHSH/framebloom">Source</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/0xSHSH/AlgoViz"><img width="100%" src="./assets/sort.png" alt="Two bars swapping positions in a sorting algorithm"></a>

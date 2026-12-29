@@ -57,3 +57,10 @@ I’m **Shanmukh**, a full-stack developer building AI tools, interactive visual
 **When should an AI agent stop and ask for review?** In SnippetLoom, I put that pause right before code leaves the app. I’m interested in how that decision changes when an agent can edit a file, send a reply or move money.
 
 Working on a similar problem? [Message me on LinkedIn](https://www.linkedin.com/in/shanmukh-sharma-8220b0391/) or [find me on X](https://x.com/ShanmukhSharma7).
+
+
+---
+
+If one of my tools saved you time, a coffee helps me keep building and sharing more.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/shanmukhsharma)
